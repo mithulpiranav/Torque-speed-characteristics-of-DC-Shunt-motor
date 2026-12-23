@@ -36,13 +36,17 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 13.	Analyze and record your inference.
     
 ## Observation Table
-<img width="636" height="295" alt="image" src="https://github.com/user-attachments/assets/d16394c9-1df2-4ad8-b85c-92dfaa51aeee" />
+<img width="1398" height="652" alt="image" src="https://github.com/user-attachments/assets/f7fee410-c78f-4025-9452-1bfc872cf358" />
+
 
 ## Output graph
+<img width="711" height="393" alt="image" src="https://github.com/user-attachments/assets/0dd702ea-746a-449f-84c0-543fd9f01412" />
 
 
 ## Simulated Output waveform
 
+<img width="1918" height="1012" alt="image" src="https://github.com/user-attachments/assets/99ccc61b-d80c-49f2-8f6e-4c603cc3678d" />
 
 
 ## RESULT.
+The speed of the DC shunt motor decreases as the load torque increases, showing an approximately linear torque-speed relationship.
